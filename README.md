@@ -50,16 +50,6 @@ python silence.py bob alice http://127.0.0.1:8000
 
 El formato del cliente es `python silence.py <mi_usuario> <companero> <url_servidor>`.
 
-### En varios equipos con Radmin VPN
-
-1. Todos los equipos se unen a la misma red de Radmin VPN.
-2. El equipo del servidor ejecuta `python silence.py server`. Al escuchar en `0.0.0.0`, acepta conexiones por la interfaz de Radmin (direcciones `26.x.x.x`). Puede que el cortafuegos pida permiso para el puerto 8000.
-3. Cada cliente usa la IP de Radmin del servidor:
-
-   ```bash
-   python silence.py alice bob http://26.x.x.x:8000
-   ```
-
 ### Usuarios permitidos
 
 El servidor solo acepta los nombres de `USUARIOS_PERMITIDOS` (al principio de `silence.py`):
